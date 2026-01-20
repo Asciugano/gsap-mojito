@@ -3,6 +3,7 @@ import { ScrollTrigger, SplitText } from "gsap/all";
 import Navbar from "./widgets/navbar";
 import Hero from "./widgets/hero";
 import Cocktails from "./widgets/cocktails";
+import About from "./widgets/about";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -12,6 +13,7 @@ export default function App() {
       <Navbar />
       <Hero />
       <Cocktails />
+      <About />
     </main>
   );
 }
