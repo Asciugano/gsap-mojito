@@ -57,6 +57,7 @@ export default function Hero() {
         start: startValue,
         end: endValue,
         pin: true,
+        pinSpacing: false,
         scrub: true,
       },
     });
@@ -65,7 +66,7 @@ export default function Hero() {
 
     videoRef.current.onloadedmetadata = () => {
       videoTilmelineRef.to(videoRef.current, {
-        currentTime: videoRef.current.duration,
+        currentTime: videoRef.current!.duration,
       });
     };
   }, []);
