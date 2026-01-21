@@ -5,6 +5,7 @@ import Hero from "./widgets/hero";
 import Cocktails from "./widgets/cocktails";
 import About from "./widgets/about";
 import Art from "./widgets/art";
+import Menu from "./widgets/menu";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -16,6 +17,7 @@ export default function App() {
       <Cocktails />
       <About />
       <Art />
+      <Menu />
     </main>
   );
 }
