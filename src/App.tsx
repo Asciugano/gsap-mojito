@@ -6,6 +6,7 @@ import Cocktails from "./widgets/cocktails";
 import About from "./widgets/about";
 import Art from "./widgets/art";
 import Menu from "./widgets/menu";
+import Contact from "./widgets/contant";
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
 
@@ -18,6 +19,7 @@ export default function App() {
       <About />
       <Art />
       <Menu />
+      <Contact />
     </main>
   );
 }
